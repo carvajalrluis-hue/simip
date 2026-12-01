@@ -36,6 +36,7 @@ jobs:
           cp index.html _site/
           cp data/projects.json _site/data/
           if [ -f data/health.json ]; then cp data/health.json _site/data/; fi
+          if [ -f data/discovery.json ]; then cp data/discovery.json _site/data/; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
