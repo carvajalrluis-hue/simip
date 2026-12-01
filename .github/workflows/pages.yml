@@ -38,6 +38,7 @@ jobs:
           if [ -f data/health.json ]; then cp data/health.json _site/data/; fi
           if [ -f data/discovery.json ]; then cp data/discovery.json _site/data/; fi
           if [ -f data/ingestion.json ]; then cp data/ingestion.json _site/data/; fi
+          if [ -f data/catalogs.json ]; then cp data/catalogs.json _site/data/; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
