@@ -1,0 +1,166 @@
+{
+  "checkedAt": "2026-12-01T17:08:40.936744+00:00",
+  "sources": [
+    {
+      "name": "Concesiones - cartera",
+      "url": "https://concesiones.mop.gob.cl/project_category/cartera-2026-2030/",
+      "checkedAt": "2026-12-01T17:08:40.936744+00:00",
+      "lastSuccess": "2026-12-01T17:08:40.936744+00:00",
+      "status": "OK",
+      "links": [
+        {
+          "url": "https://concesiones.mop.gob.cl/project/carcel-santiago-1/",
+          "name": "Concesión Cárcel Alta Seguridad (Santiago 1)",
+          "firstSeen": "2026-12-01T17:08:40.936744+00:00",
+          "new": false
+        },
+        {
+          "url": "https://concesiones.mop.gob.cl/project/centro-penitenciario-de-calama/",
+          "name": "Concesión Centro Penitenciario de Calama",
+          "firstSeen": "2026-12-01T17:08:40.936744+00:00",
+          "new": false
+        },
+        {
+          "url": "https://concesiones.mop.gob.cl/project/concesion-ruta-5-tramo-caldera-taltal/",
+          "name": "Concesión Ruta 5 Tramo Caldera – Taltal",
+          "firstSeen": "2026-12-01T17:08:40.936744+00:00",
+          "new": false
+        },
+        {
+          "url": "https://concesiones.mop.gob.cl/project/segunda-concesion-carcelesg1/",
+          "name": "Segunda Concesión Infraestructura Penitenciaria Grupo 1 (Alto Hospicio – La Serena)",
+          "firstSeen": "2026-12-01T17:08:40.936744+00:00",
+          "new": false
+        },
+        {
+          "url": "https://concesiones.mop.gob.cl/project/segunda-concesion-carcelesg3/",
+          "name": "Segunda Concesión Infraestructura Penitenciaria Grupo 3 (Valdivia y Puerto Montt)",
+          "firstSeen": "2026-12-01T17:08:40.936744+00:00",
+          "new": false
+        },
+        {
+          "url": "https://concesiones.mop.gob.cl/project/segunda-concesion-centro-de-justicia-de-santiago/",
+          "name": "Segunda Concesión Centro de Justicia de Santiago",
+          "firstSeen": "2026-12-01T17:08:40.936744+00:00",
+          "new": false
+        },
+        {
+          "url": "https://concesiones.mop.gob.cl/project/segunda-concesion-establecimiento-penitenciario-de-rancagua/",
+          "name": "Segunda Concesión Infraestructura Penitenciaria Grupo 1.2 (Rancagua)",
+          "firstSeen": "2026-12-01T17:08:40.936744+00:00",
+          "new": false
+        },
+        {
+          "url": "https://concesiones.mop.gob.cl/project/segunda-concesion-estadio-techado-parque-ohiggins/",
+          "name": "Segunda Concesión Estadio Techado Parque O’Higgins",
+          "firstSeen": "2026-12-01T17:08:40.936744+00:00",
+          "new": false
+        },
+        {
+          "url": "https://concesiones.mop.gob.cl/project/segunda-concesion-ruta-5-tramo-collipulli-temuco/",
+          "name": "Segunda Concesión Ruta 5 Tramo Collipulli – Temuco",
+          "firstSeen": "2026-12-01T17:08:40.936744+00:00",
+          "new": false
+        }
+      ]
+    },
+    {
+      "name": "Concesiones - licitación",
+      "url": "https://concesiones.mop.gob.cl/concesiones/proyectos-en-licitacion/",
+      "checkedAt": "2026-12-01T17:08:40.936744+00:00",
+      "lastSuccess": "2026-12-01T17:08:40.936744+00:00",
+      "status": "OK",
+      "links": [
+        {
+          "url": "https://concesiones.mop.gob.cl/project/accesos-a-valdivia/",
+          "name": "Accesos a Valdivia",
+          "firstSeen": "2026-12-01T17:08:40.936744+00:00",
+          "new": false
+        },
+        {
+          "url": "https://concesiones.mop.gob.cl/project/centro-penitenciario-de-calama/",
+          "name": "Concesión Centro Penitenciario de Calama",
+          "firstSeen": "2026-12-01T17:08:40.936744+00:00",
+          "new": false
+        },
+        {
+          "url": "https://concesiones.mop.gob.cl/project/segunda-concesion-ruta-5-tramo-collipulli-temuco/",
+          "name": "Segunda Concesión Ruta 5 Tramo Collipulli – Temuco",
+          "firstSeen": "2026-12-01T17:08:40.936744+00:00",
+          "new": false
+        },
+        {
+          "url": "https://concesiones.mop.gob.cl/project/segunda-concesion-ruta-57-santiago-colina-los-andes/",
+          "name": "Segunda Concesión Ruta 57 Santiago – Colina – Los Andes",
+          "firstSeen": "2026-12-01T17:08:40.936744+00:00",
+          "new": false
+        },
+        {
+          "url": "https://concesiones.mop.gob.cl/project/sistema-alerta-de-tsunami/",
+          "name": "Concesión Sistema Nacional de Alerta Temprana de Tsunami",
+          "firstSeen": "2026-12-01T17:08:40.936744+00:00",
+          "new": false
+        },
+        {
+          "url": "https://concesiones.mop.gob.cl/project/teleferico-alto-hospicio-iquique/",
+          "name": "Teleférico Alto Hospicio – Iquique",
+          "firstSeen": "2026-12-01T17:08:40.936744+00:00",
+          "new": false
+        }
+      ]
+    },
+    {
+      "name": "MINVU",
+      "url": "https://www.minvu.gob.cl/",
+      "checkedAt": "2026-12-01T17:08:40.936744+00:00",
+      "lastSuccess": "2026-12-01T17:08:40.936744+00:00",
+      "status": "OK",
+      "links": [
+        {
+          "url": "https://www.minvu.gob.cl/noticia/minvu-y-mindep-firman-acuerdo-para-resguardar-el-uso-deportivo-de-cerro-colorado-y-desarrollar-un-proyecto-de-viviendas-de-integracion-social/",
+          "name": "Minvu y Mindep firman acuerdo para resguardar el uso deportivo de Cerro Colorado y desarrollar un proyecto de viviendas de integración social",
+          "firstSeen": "2026-12-01T17:08:40.936744+00:00",
+          "new": false
+        },
+        {
+          "url": "https://www.minvu.gob.cl/nuevo-sistema-de-inscripcion-programa-de-integracion-social-y-territorial-ds19/",
+          "name": "Inscripción a Proyectos DS19",
+          "firstSeen": "2026-12-01T17:08:40.936744+00:00",
+          "new": false
+        }
+      ]
+    },
+    {
+      "name": "DIPRES",
+      "url": "https://www.dipres.gob.cl/",
+      "checkedAt": "2026-12-01T17:08:40.936744+00:00",
+      "lastSuccess": null,
+      "status": "Error: No se encontraron enlaces pertinentes",
+      "links": []
+    },
+    {
+      "name": "SNI",
+      "url": "https://sni.gob.cl/",
+      "checkedAt": "2026-12-01T17:08:40.936744+00:00",
+      "lastSuccess": null,
+      "status": "Error: <urlopen error timed out>",
+      "links": []
+    },
+    {
+      "name": "ChileCompra - datos abiertos",
+      "url": "https://datos-abiertos.chilecompra.cl/descargas",
+      "checkedAt": "2026-12-01T17:08:40.936744+00:00",
+      "lastSuccess": null,
+      "status": "Error: No se encontraron enlaces pertinentes",
+      "links": []
+    },
+    {
+      "name": "ChileCompra - OCDS",
+      "url": "https://datos-abiertos.chilecompra.cl/descargas/procesos-ocds",
+      "checkedAt": "2026-12-01T17:08:40.936744+00:00",
+      "lastSuccess": null,
+      "status": "Error: No se encontraron enlaces pertinentes",
+      "links": []
+    }
+  ]
+}

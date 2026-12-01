@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "asOf": "2026-12-01T17:01:20.242296+00:00",
+  "asOf": "2026-12-01T17:08:39.371932+00:00",
   "projects": [
     {
       "id": "DGC-TAHI",
@@ -380,7 +380,8 @@
           "date": "Octubre 2026",
           "event": "Registrado en programación histórica DIRPLAN"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-406323",
@@ -648,7 +649,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-07 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-426054",
@@ -2788,7 +2790,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-07 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434125",
@@ -3056,7 +3059,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-07 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-431722",
@@ -3684,7 +3688,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-07 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-427184",
@@ -4168,7 +4173,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-07 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-431086",
@@ -4292,7 +4298,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-07 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-432198",
@@ -4968,7 +4975,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-07 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-432684",
@@ -5020,7 +5028,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-07 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-421074",
@@ -5048,7 +5057,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-07 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-415249",
@@ -5100,7 +5110,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-07 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-422746",
@@ -5656,7 +5667,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-08 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-435294",
@@ -6404,7 +6416,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-08 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-427141",
@@ -7200,7 +7213,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-08 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-427031",
@@ -7396,7 +7410,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-08 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-433312",
@@ -7424,7 +7439,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-08 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-424058",
@@ -7572,7 +7588,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-08 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-425592",
@@ -7600,7 +7617,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-08 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-423444",
@@ -7940,7 +7958,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-08 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-430864",
@@ -8112,7 +8131,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-08 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-433555",
@@ -8140,7 +8160,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-08 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-433562",
@@ -8168,7 +8189,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-08 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-433578",
@@ -8196,7 +8218,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-08 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-433658",
@@ -8224,7 +8247,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-08 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-422364",
@@ -9212,7 +9236,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-08 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-432305",
@@ -9312,7 +9337,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-08 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-395993",
@@ -9388,7 +9414,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Cambio de mes programado: 2026-08 → 2026-12"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-430416",
@@ -9844,7 +9871,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-431982",
@@ -9868,7 +9896,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-440446",
@@ -9892,7 +9921,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-440447",
@@ -9916,7 +9946,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-432696",
@@ -9940,7 +9971,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-432755",
@@ -9964,7 +9996,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-425017",
@@ -9988,7 +10021,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-425018",
@@ -10012,7 +10046,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-425019",
@@ -10036,7 +10071,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-425020",
@@ -10060,7 +10096,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-438864",
@@ -10084,7 +10121,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-432920",
@@ -10108,7 +10146,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-439503",
@@ -10132,7 +10171,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-440267",
@@ -10156,7 +10196,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-431827",
@@ -10180,7 +10221,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-432515",
@@ -10204,7 +10246,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-439952",
@@ -10228,7 +10271,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-425607",
@@ -10252,7 +10296,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-438568",
@@ -10276,7 +10321,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-435344",
@@ -10300,7 +10346,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-435345",
@@ -10324,7 +10371,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-437040",
@@ -10348,7 +10396,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-438564",
@@ -10372,7 +10421,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-439804",
@@ -10396,7 +10446,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-439810",
@@ -10420,7 +10471,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-435295",
@@ -10444,7 +10496,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-439811",
@@ -10468,7 +10521,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-439815",
@@ -10492,7 +10546,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-411107",
@@ -10516,7 +10571,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-431678",
@@ -10540,7 +10596,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-431679",
@@ -10564,7 +10621,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-431680",
@@ -10588,7 +10646,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-427211",
@@ -10612,7 +10671,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-430321",
@@ -10636,7 +10696,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-422659",
@@ -10660,7 +10721,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-427132",
@@ -10684,7 +10746,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-413351",
@@ -10708,7 +10771,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-425482",
@@ -10732,7 +10796,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-425483",
@@ -10756,7 +10821,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-425492",
@@ -10780,7 +10846,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-425582",
@@ -10804,7 +10871,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-425586",
@@ -10828,7 +10896,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-439711",
@@ -10852,7 +10921,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-437246",
@@ -10876,7 +10946,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-437248",
@@ -10900,7 +10971,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-437249",
@@ -10924,7 +10996,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-439275",
@@ -10948,7 +11021,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-439279",
@@ -10972,7 +11046,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-440400",
@@ -10996,7 +11071,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-440401",
@@ -11020,7 +11096,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-440402",
@@ -11044,7 +11121,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-390402",
@@ -11068,7 +11146,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-440674",
@@ -11092,7 +11171,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-440675",
@@ -11116,7 +11196,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-439095",
@@ -11140,7 +11221,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-440673",
@@ -11164,7 +11246,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434167",
@@ -11188,7 +11271,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-435597",
@@ -11212,7 +11296,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-372924",
@@ -11236,7 +11321,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-440676",
@@ -11260,7 +11346,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-440677",
@@ -11284,7 +11371,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-427005",
@@ -11308,7 +11396,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-427013",
@@ -11332,7 +11421,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-433303",
@@ -11356,7 +11446,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-433305",
@@ -11380,7 +11471,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-433309",
@@ -11404,7 +11496,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-433311",
@@ -11428,7 +11521,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-440691",
@@ -11452,7 +11546,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-440520",
@@ -11476,7 +11571,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-433315",
@@ -11500,7 +11596,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-418015",
@@ -11524,7 +11621,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-425472",
@@ -11548,7 +11646,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-440086",
@@ -11572,7 +11671,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-440090",
@@ -11596,7 +11696,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-426091",
@@ -11620,7 +11721,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-422888",
@@ -11644,7 +11746,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-276942",
@@ -11668,7 +11771,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-423381",
@@ -11692,7 +11796,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-395057",
@@ -11716,7 +11821,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-437003",
@@ -11740,7 +11846,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-437486",
@@ -11764,7 +11871,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-430551",
@@ -11788,7 +11896,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-438749",
@@ -11812,7 +11921,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-425439",
@@ -11836,7 +11946,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-391201",
@@ -11860,7 +11971,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-438747",
@@ -11884,7 +11996,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-439831",
@@ -11908,7 +12021,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-253169",
@@ -11932,7 +12046,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-425448",
@@ -11956,7 +12071,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-425449",
@@ -11980,7 +12096,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-425456",
@@ -12004,7 +12121,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-433772",
@@ -12028,7 +12146,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-436395",
@@ -12052,7 +12171,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-439648",
@@ -12076,7 +12196,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-358861",
@@ -12100,7 +12221,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-438654",
@@ -12124,7 +12246,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-409314",
@@ -12148,7 +12271,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-414874",
@@ -12172,7 +12296,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-407914",
@@ -12196,7 +12321,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-408159",
@@ -12220,7 +12346,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-408161",
@@ -12244,7 +12371,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-413106",
@@ -12268,7 +12396,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-424846",
@@ -12292,7 +12421,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-424851",
@@ -12316,7 +12446,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-433985",
@@ -12340,7 +12471,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-435979",
@@ -12364,7 +12496,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-423864",
@@ -12388,7 +12521,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-416770",
@@ -12412,7 +12546,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-432863",
@@ -12436,7 +12571,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-436634",
@@ -12460,7 +12596,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-437336",
@@ -12484,7 +12621,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-437337",
@@ -12508,7 +12646,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-405758",
@@ -12532,7 +12671,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-407048",
@@ -12556,7 +12696,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-407062",
@@ -12580,7 +12721,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-416963",
@@ -12604,7 +12746,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-416964",
@@ -12628,7 +12771,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-419111",
@@ -12652,7 +12796,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-419118",
@@ -12676,7 +12821,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-425059",
@@ -12700,7 +12846,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-425060",
@@ -12724,7 +12871,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-437625",
@@ -12748,7 +12896,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-378825",
@@ -12772,7 +12921,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-432828",
@@ -12796,7 +12946,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-432829",
@@ -12820,7 +12971,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-435058",
@@ -12844,7 +12996,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-435059",
@@ -12868,7 +13021,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-371185",
@@ -12892,7 +13046,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-426298",
@@ -12916,7 +13071,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-431226",
@@ -12940,7 +13096,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-436039",
@@ -12964,7 +13121,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-438381",
@@ -12988,7 +13146,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-438382",
@@ -13012,7 +13171,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-439271",
@@ -13036,7 +13196,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-439276",
@@ -13060,7 +13221,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-439867",
@@ -13084,7 +13246,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-439049",
@@ -13108,7 +13271,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434461",
@@ -13132,7 +13296,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-370181",
@@ -13156,7 +13321,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-431416",
@@ -13180,7 +13346,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-440510",
@@ -13204,7 +13371,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-431253",
@@ -13228,7 +13396,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-433682",
@@ -13252,7 +13421,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434390",
@@ -13276,7 +13446,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434462",
@@ -13300,7 +13471,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-440022",
@@ -13324,7 +13496,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434413",
@@ -13348,7 +13521,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434429",
@@ -13372,7 +13546,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-430876",
@@ -13396,7 +13571,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-431254",
@@ -13420,7 +13596,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-431423",
@@ -13444,7 +13621,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-431428",
@@ -13468,7 +13646,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-433890",
@@ -13492,7 +13671,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434393",
@@ -13516,7 +13696,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434409",
@@ -13540,7 +13721,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434451",
@@ -13564,7 +13746,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434452",
@@ -13588,7 +13771,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434454",
@@ -13612,7 +13796,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434455",
@@ -13636,7 +13821,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434457",
@@ -13660,7 +13846,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434458",
@@ -13684,7 +13871,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434459",
@@ -13708,7 +13896,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434460",
@@ -13732,7 +13921,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434468",
@@ -13756,7 +13946,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434469",
@@ -13780,7 +13971,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-437063",
@@ -13804,7 +13996,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-439671",
@@ -13828,7 +14021,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-439692",
@@ -13852,7 +14046,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-433824",
@@ -13876,7 +14071,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434404",
@@ -13900,7 +14096,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-371830",
@@ -13924,7 +14121,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-431258",
@@ -13948,7 +14146,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-431430",
@@ -13972,7 +14171,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434408",
@@ -13996,7 +14196,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434410",
@@ -14020,7 +14221,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434435",
@@ -14044,7 +14246,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434442",
@@ -14068,7 +14271,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434406",
@@ -14092,7 +14296,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434437",
@@ -14116,7 +14321,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-436714",
@@ -14140,7 +14346,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-437998",
@@ -14164,7 +14371,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-437062",
@@ -14188,7 +14396,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434415",
@@ -14212,7 +14421,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434448",
@@ -14236,7 +14446,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434464",
@@ -14260,7 +14471,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434387",
@@ -14284,7 +14496,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434397",
@@ -14308,7 +14521,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434405",
@@ -14332,7 +14546,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434416",
@@ -14356,7 +14571,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434420",
@@ -14380,7 +14596,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-434434",
@@ -14404,7 +14621,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-436632",
@@ -14428,7 +14646,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-437064",
@@ -14452,7 +14671,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     },
     {
       "id": "MOP-438060",
@@ -14476,7 +14696,8 @@
           "date": "2026-12-01T17:01:20.242296+00:00",
           "event": "Contrato detectado en planilla oficial"
         }
-      ]
+      ],
+      "planningEvidence": "Programación oficial, no adjudicación ni financiamiento confirmado"
     }
   ]
 }
