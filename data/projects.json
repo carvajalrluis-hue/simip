@@ -1,0 +1,383 @@
+{
+  "schema": 1,
+  "asOf": "2026-12-01",
+  "projects": [
+    {
+      "id": "DGC-TAHI",
+      "name": "Teleférico Alto Hospicio–Iquique",
+      "agency": "Concesiones",
+      "region": "Tarapacá",
+      "type": "Concesión",
+      "amount": null,
+      "currency": "USD",
+      "status": "Aplazado",
+      "milestone": "24/06/2027 · recepción de ofertas",
+      "source": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/11/RES-DGC-N%C2%B071TR.pdf",
+      "sourceDate": "Noviembre 2026",
+      "confidence": "Fecha respaldada por circular 11; monto no incorporado",
+      "history": [
+        {
+          "date": "Noviembre 2026",
+          "event": "Circular 11: recepción reprogramada a 24/06/2027"
+        }
+      ]
+    },
+    {
+      "id": "MOP-436794",
+      "bip": "40018779-0",
+      "name": "Sistema de drenaje Santa Marta, etapa 1, Maipú",
+      "agency": "DOH",
+      "region": "Metropolitana",
+      "type": "Obra hidráulica",
+      "amount": 22751503000,
+      "currency": "CLP",
+      "status": "Por verificar",
+      "milestone": "Noviembre 2026 (programación histórica)",
+      "source": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
+      "sourceDate": "Octubre 2026",
+      "confidence": "Transcripción piloto; estado y monto pendientes de cotejo individual",
+      "history": [
+        {
+          "date": "Octubre 2026",
+          "event": "Registrado en programación histórica DIRPLAN"
+        }
+      ]
+    },
+    {
+      "id": "MOP-403161",
+      "bip": "30120090-0",
+      "name": "Sistema de aguas lluvias Quilque, etapa 2",
+      "agency": "DOH",
+      "region": "Biobío",
+      "type": "Obra hidráulica",
+      "amount": 14547161000,
+      "currency": "CLP",
+      "status": "Por verificar",
+      "milestone": "Noviembre 2026 (programación histórica)",
+      "source": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
+      "sourceDate": "Octubre 2026",
+      "confidence": "Transcripción piloto; estado y monto pendientes de cotejo individual",
+      "history": [
+        {
+          "date": "Octubre 2026",
+          "event": "Registrado en programación histórica DIRPLAN"
+        }
+      ]
+    },
+    {
+      "id": "MOP-437245",
+      "bip": "40070141-0",
+      "name": "Conservación vial Parral–Retiro",
+      "agency": "Vialidad",
+      "region": "Maule",
+      "type": "Obra vial",
+      "amount": 6318900000,
+      "currency": "CLP",
+      "status": "Por verificar",
+      "milestone": "Noviembre 2026 (programación histórica)",
+      "source": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
+      "sourceDate": "Octubre 2026",
+      "confidence": "Transcripción piloto; estado y monto pendientes de cotejo individual",
+      "history": [
+        {
+          "date": "Octubre 2026",
+          "event": "Registrado en programación histórica DIRPLAN"
+        }
+      ]
+    },
+    {
+      "id": "MOP-437228",
+      "bip": "40081368-0",
+      "name": "Canal Las Mercedes",
+      "agency": "DOH",
+      "region": "Metropolitana",
+      "type": "Obra hidráulica",
+      "amount": 4209399000,
+      "currency": "CLP",
+      "status": "Por verificar",
+      "milestone": "Noviembre 2026 (programación histórica)",
+      "source": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
+      "sourceDate": "Octubre 2026",
+      "confidence": "Transcripción piloto; estado y monto pendientes de cotejo individual",
+      "history": [
+        {
+          "date": "Octubre 2026",
+          "event": "Registrado en programación histórica DIRPLAN"
+        }
+      ]
+    },
+    {
+      "id": "MOP-433591",
+      "bip": "40070041-0",
+      "name": "Pavimentación Ruta D-715",
+      "agency": "Vialidad",
+      "region": "Coquimbo",
+      "type": "Obra vial",
+      "amount": 3357896000,
+      "currency": "CLP",
+      "status": "Por verificar",
+      "milestone": "Noviembre 2026 (programación histórica)",
+      "source": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
+      "sourceDate": "Octubre 2026",
+      "confidence": "Transcripción piloto; estado y monto pendientes de cotejo individual",
+      "history": [
+        {
+          "date": "Octubre 2026",
+          "event": "Registrado en programación histórica DIRPLAN"
+        }
+      ]
+    },
+    {
+      "id": "MOP-435115",
+      "bip": "40016648-0",
+      "name": "Mejoramiento borde costero Pelluhue",
+      "agency": "DOP",
+      "region": "Maule",
+      "type": "Obra portuaria",
+      "amount": 3000000000,
+      "currency": "CLP",
+      "status": "Por verificar",
+      "milestone": "Noviembre 2026 (programación histórica)",
+      "source": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
+      "sourceDate": "Octubre 2026",
+      "confidence": "Transcripción piloto; estado y monto pendientes de cotejo individual",
+      "history": [
+        {
+          "date": "Octubre 2026",
+          "event": "Registrado en programación histórica DIRPLAN"
+        }
+      ]
+    },
+    {
+      "id": "MOP-433595",
+      "bip": "40070041-0",
+      "name": "Pavimentación Ruta D-969",
+      "agency": "Vialidad",
+      "region": "Coquimbo",
+      "type": "Obra vial",
+      "amount": 2147619000,
+      "currency": "CLP",
+      "status": "Por verificar",
+      "milestone": "Noviembre 2026 (programación histórica)",
+      "source": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
+      "sourceDate": "Octubre 2026",
+      "confidence": "Transcripción piloto; estado y monto pendientes de cotejo individual",
+      "history": [
+        {
+          "date": "Octubre 2026",
+          "event": "Registrado en programación histórica DIRPLAN"
+        }
+      ]
+    },
+    {
+      "id": "MOP-435053",
+      "bip": "40070382-0, 40074072-0, 40076008-0, 40079158-0",
+      "name": "Conservación de riberas",
+      "agency": "DOH",
+      "region": "Los Lagos",
+      "type": "Obra hidráulica",
+      "amount": 1524038000,
+      "currency": "CLP",
+      "status": "Por verificar",
+      "milestone": "Noviembre 2026 (programación histórica)",
+      "source": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
+      "sourceDate": "Octubre 2026",
+      "confidence": "Transcripción piloto; estado y monto pendientes de cotejo individual",
+      "history": [
+        {
+          "date": "Octubre 2026",
+          "event": "Registrado en programación histórica DIRPLAN"
+        }
+      ]
+    },
+    {
+      "id": "MOP-433594",
+      "bip": "40070041-0",
+      "name": "Pavimentación Ruta D-931",
+      "agency": "Vialidad",
+      "region": "Coquimbo",
+      "type": "Obra vial",
+      "amount": 1319524000,
+      "currency": "CLP",
+      "status": "Por verificar",
+      "milestone": "Noviembre 2026 (programación histórica)",
+      "source": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
+      "sourceDate": "Octubre 2026",
+      "confidence": "Transcripción piloto; estado y monto pendientes de cotejo individual",
+      "history": [
+        {
+          "date": "Octubre 2026",
+          "event": "Registrado en programación histórica DIRPLAN"
+        }
+      ]
+    },
+    {
+      "id": "MOP-436372",
+      "bip": "40073613-0",
+      "name": "Túnel Canal Culiprán",
+      "agency": "DOH",
+      "region": "Metropolitana",
+      "type": "Obra hidráulica",
+      "amount": 991967000,
+      "currency": "CLP",
+      "status": "Por verificar",
+      "milestone": "Noviembre 2026 (programación histórica)",
+      "source": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
+      "sourceDate": "Octubre 2026",
+      "confidence": "Transcripción piloto; estado y monto pendientes de cotejo individual",
+      "history": [
+        {
+          "date": "Octubre 2026",
+          "event": "Registrado en programación histórica DIRPLAN"
+        }
+      ]
+    },
+    {
+      "id": "MOP-435604",
+      "bip": "40050299-0",
+      "name": "Conservación zonas escolares, Itata",
+      "agency": "Vialidad",
+      "region": "Ñuble",
+      "type": "Obra vial",
+      "amount": 843245000,
+      "currency": "CLP",
+      "status": "Por verificar",
+      "milestone": "Noviembre 2026 (programación histórica)",
+      "source": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
+      "sourceDate": "Octubre 2026",
+      "confidence": "Transcripción piloto; estado y monto pendientes de cotejo individual",
+      "history": [
+        {
+          "date": "Octubre 2026",
+          "event": "Registrado en programación histórica DIRPLAN"
+        }
+      ]
+    },
+    {
+      "id": "MOP-433592",
+      "bip": "40070041-0",
+      "name": "Pavimentación Ruta D-841",
+      "agency": "Vialidad",
+      "region": "Coquimbo",
+      "type": "Obra vial",
+      "amount": 837143000,
+      "currency": "CLP",
+      "status": "Por verificar",
+      "milestone": "Noviembre 2026 (programación histórica)",
+      "source": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
+      "sourceDate": "Octubre 2026",
+      "confidence": "Transcripción piloto; estado y monto pendientes de cotejo individual",
+      "history": [
+        {
+          "date": "Octubre 2026",
+          "event": "Registrado en programación histórica DIRPLAN"
+        }
+      ]
+    },
+    {
+      "id": "MOP-426563",
+      "bip": "40077561-0",
+      "name": "Conservación río Turbio",
+      "agency": "DOH",
+      "region": "Aysén",
+      "type": "Obra hidráulica",
+      "amount": 301742000,
+      "currency": "CLP",
+      "status": "Por verificar",
+      "milestone": "Noviembre 2026 (programación histórica)",
+      "source": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
+      "sourceDate": "Octubre 2026",
+      "confidence": "Transcripción piloto; estado y monto pendientes de cotejo individual",
+      "history": [
+        {
+          "date": "Octubre 2026",
+          "event": "Registrado en programación histórica DIRPLAN"
+        }
+      ]
+    },
+    {
+      "id": "MOP-391293",
+      "bip": "30132761-0",
+      "name": "Diseño mejoramiento Ruta 181-CH Victoria–Curacautín",
+      "agency": "Vialidad",
+      "region": "Araucanía",
+      "type": "Diseño",
+      "amount": 40000000,
+      "currency": "CLP",
+      "status": "Por verificar",
+      "milestone": "Noviembre 2026 (programación histórica)",
+      "source": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
+      "sourceDate": "Octubre 2026",
+      "confidence": "Transcripción piloto; estado y monto pendientes de cotejo individual",
+      "history": [
+        {
+          "date": "Octubre 2026",
+          "event": "Registrado en programación histórica DIRPLAN"
+        }
+      ]
+    },
+    {
+      "id": "MOP-427044",
+      "bip": "40077971-0",
+      "name": "Diseño mejoramiento Ruta T-350 Cutipay–Niebla",
+      "agency": "Vialidad",
+      "region": "Los Ríos",
+      "type": "Diseño",
+      "amount": 430000000,
+      "currency": "CLP",
+      "status": "Por verificar",
+      "milestone": "Noviembre 2026 (programación histórica)",
+      "source": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
+      "sourceDate": "Octubre 2026",
+      "confidence": "Transcripción piloto; estado y monto pendientes de cotejo individual",
+      "history": [
+        {
+          "date": "Octubre 2026",
+          "event": "Registrado en programación histórica DIRPLAN"
+        }
+      ]
+    },
+    {
+      "id": "MOP-427048",
+      "bip": "40056524-0",
+      "name": "Prefactibilidad conexión vial Las Mulatas–Torobayo",
+      "agency": "Vialidad",
+      "region": "Los Ríos",
+      "type": "Prefactibilidad",
+      "amount": 2010000000,
+      "currency": "CLP",
+      "status": "Por verificar",
+      "milestone": "Noviembre 2026 (programación histórica)",
+      "source": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
+      "sourceDate": "Octubre 2026",
+      "confidence": "Transcripción piloto; estado y monto pendientes de cotejo individual",
+      "history": [
+        {
+          "date": "Octubre 2026",
+          "event": "Registrado en programación histórica DIRPLAN"
+        }
+      ]
+    },
+    {
+      "id": "MOP-413662",
+      "bip": "40059879-0",
+      "name": "Diseño mejoramiento Ruta 7 Coyhaique–Valle Simpson",
+      "agency": "Vialidad",
+      "region": "Aysén",
+      "type": "Diseño",
+      "amount": 725000000,
+      "currency": "CLP",
+      "status": "Por verificar",
+      "milestone": "Noviembre 2026 (programación histórica)",
+      "source": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
+      "sourceDate": "Octubre 2026",
+      "confidence": "Transcripción piloto; estado y monto pendientes de cotejo individual",
+      "history": [
+        {
+          "date": "Octubre 2026",
+          "event": "Registrado en programación histórica DIRPLAN"
+        }
+      ]
+    }
+  ]
+}
