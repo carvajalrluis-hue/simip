@@ -1,37 +1,45 @@
 {
-  "checkedAt": "2026-12-01T16:56:42.717871+00:00",
+  "checkedAt": "2026-12-01T17:01:01.903085+00:00",
   "sources": [
     {
       "url": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/11/RES-DGC-N%C2%B071TR.pdf",
       "name": "Concesiones · evidencia documental",
       "status": "HTTP 200",
-      "changed": null,
+      "changed": false,
       "sha256": "395947ba456e9350d9ba07fc516bb4151c98c3d82b5ceb0c3a5300f30e554790",
-      "lastSuccess": "2026-12-01T16:56:42.717871+00:00"
+      "lastSuccess": "2026-12-01T17:01:01.903085+00:00"
     },
     {
       "url": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
       "name": "Vialidad · evidencia documental",
       "status": "HTTP 200",
-      "changed": null,
+      "changed": false,
       "sha256": "6186cbc1864fa03772522ae877d5a01ba6b47225e53817530e3e23bc790086db",
-      "lastSuccess": "2026-12-01T16:56:42.717871+00:00"
+      "lastSuccess": "2026-12-01T17:01:01.903085+00:00"
+    },
+    {
+      "url": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/06/contratos_obras_estudios_asesorias_por_licitar-18-junio-31-agosto-2026.xls",
+      "name": "Dirección General de Aguas · evidencia documental",
+      "status": "HTTP 200",
+      "changed": null,
+      "sha256": "74645cbcc5314d88fa1c04b9744bb0621b8fa9326709851a9fd2b54a60ea8ba1",
+      "lastSuccess": "2026-12-01T17:01:01.903085+00:00"
     },
     {
       "url": "https://concesiones.mop.gob.cl/project/teleferico-alto-hospicio-iquique/",
       "name": "Concesiones · teleférico",
       "status": "HTTP 200",
-      "changed": null,
-      "sha256": "60d18ab931ce6039aea978e1ba448153605bfad149201b3e17e7c15fc6519d57",
-      "lastSuccess": "2026-12-01T16:56:42.717871+00:00"
+      "changed": true,
+      "sha256": "509bdb5019af1b1d5774192de973dd446e93ca0156cff907fa6eecc8aea74c5a",
+      "lastSuccess": "2026-12-01T17:01:01.903085+00:00"
     },
     {
       "url": "https://planeamiento.mop.gob.cl/",
       "name": "DIRPLAN · portada",
       "status": "HTTP 200",
-      "changed": null,
-      "sha256": "c176ab27d583a56bf8537f429a44ec316f6cfb7cc9afde42d46fdfe8d783188f",
-      "lastSuccess": "2026-12-01T16:56:42.717871+00:00"
+      "changed": true,
+      "sha256": "3425bb401f829d91fc89d467ed2597823ccc6effde9af560a861c77665180a6b",
+      "lastSuccess": "2026-12-01T17:01:01.903085+00:00"
     }
   ]
 }
