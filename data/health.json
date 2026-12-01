@@ -1,0 +1,37 @@
+{
+  "checkedAt": "2026-12-01T16:56:42.717871+00:00",
+  "sources": [
+    {
+      "url": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/11/RES-DGC-N%C2%B071TR.pdf",
+      "name": "Concesiones · evidencia documental",
+      "status": "HTTP 200",
+      "changed": null,
+      "sha256": "395947ba456e9350d9ba07fc516bb4151c98c3d82b5ceb0c3a5300f30e554790",
+      "lastSuccess": "2026-12-01T16:56:42.717871+00:00"
+    },
+    {
+      "url": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
+      "name": "Vialidad · evidencia documental",
+      "status": "HTTP 200",
+      "changed": null,
+      "sha256": "6186cbc1864fa03772522ae877d5a01ba6b47225e53817530e3e23bc790086db",
+      "lastSuccess": "2026-12-01T16:56:42.717871+00:00"
+    },
+    {
+      "url": "https://concesiones.mop.gob.cl/project/teleferico-alto-hospicio-iquique/",
+      "name": "Concesiones · teleférico",
+      "status": "HTTP 200",
+      "changed": null,
+      "sha256": "60d18ab931ce6039aea978e1ba448153605bfad149201b3e17e7c15fc6519d57",
+      "lastSuccess": "2026-12-01T16:56:42.717871+00:00"
+    },
+    {
+      "url": "https://planeamiento.mop.gob.cl/",
+      "name": "DIRPLAN · portada",
+      "status": "HTTP 200",
+      "changed": null,
+      "sha256": "c176ab27d583a56bf8537f429a44ec316f6cfb7cc9afde42d46fdfe8d783188f",
+      "lastSuccess": "2026-12-01T16:56:42.717871+00:00"
+    }
+  ]
+}
