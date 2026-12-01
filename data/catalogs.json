@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-01T17:08:40.936744+00:00",
+  "checkedAt": "2026-12-01T20:31:31.485781+00:00",
   "sources": [
     {
       "name": "Concesiones - cartera",
       "url": "https://concesiones.mop.gob.cl/project_category/cartera-2026-2030/",
-      "checkedAt": "2026-12-01T17:08:40.936744+00:00",
-      "lastSuccess": "2026-12-01T17:08:40.936744+00:00",
+      "checkedAt": "2026-12-01T20:31:31.485781+00:00",
+      "lastSuccess": "2026-12-01T20:31:31.485781+00:00",
       "status": "OK",
       "links": [
         {
@@ -67,8 +67,8 @@
     {
       "name": "Concesiones - licitación",
       "url": "https://concesiones.mop.gob.cl/concesiones/proyectos-en-licitacion/",
-      "checkedAt": "2026-12-01T17:08:40.936744+00:00",
-      "lastSuccess": "2026-12-01T17:08:40.936744+00:00",
+      "checkedAt": "2026-12-01T20:31:31.485781+00:00",
+      "lastSuccess": "2026-12-01T20:31:31.485781+00:00",
       "status": "OK",
       "links": [
         {
@@ -112,15 +112,15 @@
     {
       "name": "MINVU",
       "url": "https://www.minvu.gob.cl/",
-      "checkedAt": "2026-12-01T17:08:40.936744+00:00",
-      "lastSuccess": "2026-12-01T17:08:40.936744+00:00",
+      "checkedAt": "2026-12-01T20:31:31.485781+00:00",
+      "lastSuccess": "2026-12-01T20:31:31.485781+00:00",
       "status": "OK",
       "links": [
         {
-          "url": "https://www.minvu.gob.cl/noticia/minvu-y-mindep-firman-acuerdo-para-resguardar-el-uso-deportivo-de-cerro-colorado-y-desarrollar-un-proyecto-de-viviendas-de-integracion-social/",
-          "name": "Minvu y Mindep firman acuerdo para resguardar el uso deportivo de Cerro Colorado y desarrollar un proyecto de viviendas de integración social",
-          "firstSeen": "2026-12-01T17:08:40.936744+00:00",
-          "new": false
+          "url": "https://www.minvu.gob.cl/noticia/congreso-despacha-a-ley-proyectos-que-reducen-tramites-en-materia-de-vivienda/",
+          "name": "Congreso despacha a ley proyectos que reducen trámites en materia de vivienda",
+          "firstSeen": "2026-12-01T20:31:31.485781+00:00",
+          "new": true
         },
         {
           "url": "https://www.minvu.gob.cl/nuevo-sistema-de-inscripcion-programa-de-integracion-social-y-territorial-ds19/",
@@ -133,7 +133,7 @@
     {
       "name": "DIPRES",
       "url": "https://www.dipres.gob.cl/",
-      "checkedAt": "2026-12-01T17:08:40.936744+00:00",
+      "checkedAt": "2026-12-01T20:31:31.485781+00:00",
       "lastSuccess": null,
       "status": "Error: No se encontraron enlaces pertinentes",
       "links": []
@@ -141,7 +141,7 @@
     {
       "name": "SNI",
       "url": "https://sni.gob.cl/",
-      "checkedAt": "2026-12-01T17:08:40.936744+00:00",
+      "checkedAt": "2026-12-01T20:31:31.485781+00:00",
       "lastSuccess": null,
       "status": "Error: <urlopen error timed out>",
       "links": []
@@ -149,7 +149,7 @@
     {
       "name": "ChileCompra - datos abiertos",
       "url": "https://datos-abiertos.chilecompra.cl/descargas",
-      "checkedAt": "2026-12-01T17:08:40.936744+00:00",
+      "checkedAt": "2026-12-01T20:31:31.485781+00:00",
       "lastSuccess": null,
       "status": "Error: No se encontraron enlaces pertinentes",
       "links": []
@@ -157,7 +157,7 @@
     {
       "name": "ChileCompra - OCDS",
       "url": "https://datos-abiertos.chilecompra.cl/descargas/procesos-ocds",
-      "checkedAt": "2026-12-01T17:08:40.936744+00:00",
+      "checkedAt": "2026-12-01T20:31:31.485781+00:00",
       "lastSuccess": null,
       "status": "Error: No se encontraron enlaces pertinentes",
       "links": []
