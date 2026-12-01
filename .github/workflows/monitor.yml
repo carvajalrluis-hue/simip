@@ -1,0 +1,24 @@
+name: Monitor de fuentes públicas
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: simip-monitor
+  cancel-in-progress: false
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Consultar documentos
+        run: python3 scripts/monitor.py
+      - name: Registrar auditoría
+        run: |
+          git config user.name "SIMIP Monitor"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/health.json
+          git diff --cached --quiet || (git commit -m "Monitor: comprobación de fuentes" && git push)
