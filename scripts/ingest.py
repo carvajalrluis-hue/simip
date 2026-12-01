@@ -26,10 +26,17 @@ for u in sorted(docs,key=key,reverse=True)[:8]:
         with urllib.request.urlopen(u,timeout=40) as r: raw=r.read(20000001)
         if len(raw)>20000000: raise ValueError('Archivo demasiado grande')
         sheets=pd.read_excel(io.BytesIO(raw),sheet_name=None,header=None)
-        records={}
+        records={}; conflicts=set(); headers=[]
         for sheet,df in sheets.items():
             for i in range(min(30,len(df))):
                 h={norm(v):j for j,v in enumerate(df.iloc[i])}
+                if any('contrato' in k for k in h): headers.append([val(v) for v in df.iloc[i] if val(v)])
+                aliases={'servicio':['direccion','serviciomop','unidadtecnica','nombreServicio'],'region':['nombreregion','regioncontrato'],'codcontrato':['codigocontrato','codcontratomop','codigocontratomop','numerocontrato','ncontrato','contratoid','idcontrato'],'nombrecontrato':['nombre','descripcioncontrato','denominacioncontrato','nombreobra'],'tipodegasto':['tipocontrato','tipodecontrato','tipologia','tipo','clasedegasto'],'meslicitacion':['mesdelicitacion','mesprogramadolicitacion','fechalicitacion','fechadelicitacion','mesestimadolicitacion'],'codbip':['codigobip','bip']}
+                for target,choices in aliases.items():
+                    if target not in h:
+                        for a in choices:
+                            if norm(a) in h:
+                                h[target]=h[norm(a)]; break
                 required=['servicio','region','codcontrato','nombrecontrato','tipodegasto','meslicitacion']
                 if not all(k in h for k in required): continue
                 for ix,row in df.iloc[i+1:].iterrows():
@@ -40,14 +47,24 @@ for u in sorted(docs,key=key,reverse=True)[:8]:
                     ident='MOP-'+code[1]
                     agency={'direcciondevialidad':'Vialidad','direcciondeobrashidraulicas':'DOH','direcciondeobrasportuarias':'DOP'}.get(norm(service),service)
                     item={'id':ident,'bip':val(get('codbip')),'name':name,'agency':agency,'region':region,'type':kind,'amount':None,'currency':'CLP','status':'Programación MOP','milestone':date+' · mes programado','plannedMonth':date,'source':u,'sourceDate':'Archivo oficial '+str(key(u)),'confidence':'Extracción automática; estado contractual no verificado. Montos omitidos hasta validar unidad.','sourceRow':int(ix)+1,'sourceSheet':str(sheet),'history':[]}
-                    if ident in records and records[ident]!=item: raise ValueError('Código duplicado en planilla: '+ident)
+                    if ident in records:
+                        prior=records[ident]
+                        fields=['name','agency','region','type','plannedMonth','bip']
+                        if any(prior[k]!=item[k] for k in fields):
+                            conflicts.add(ident)
+                        continue
                     records[ident]=item
                 break
-        if not records: raise ValueError('No se reconoció estructura de columnas')
+        for ident in conflicts: records.pop(ident,None)
+        if conflicts: report['errors'].append({'source':u,'error':'Códigos con datos contradictorios excluidos','count':len(conflicts),'ids':sorted(conflicts)[:30]})
+        if not records:
+            report['headers']=headers[:8]
+            raise ValueError('No se reconoció estructura de columnas')
         # Only use newest successfully parsed document; never treat disappearance as cancellation.
         for ident,item in records.items():
             old=projects.get(ident)
             if old and key(old.get('source',''))>key(u): continue
+            if old and old.get('amount') is not None and old.get('source')==u: item['amount']=old['amount']
             history=list(old.get('history',[])) if old else []
             if old and old.get('plannedMonth') and old['plannedMonth']!=item['plannedMonth']:
                 history.append({'date':now,'event':'Cambio de mes programado: '+old['plannedMonth']+' → '+item['plannedMonth']})
@@ -59,11 +76,11 @@ for u in sorted(docs,key=key,reverse=True)[:8]:
             if old!=item:
                 report['updated' if old else 'added']+=1
                 projects[ident]=item
-        report.update(status='OK',source=u,rows=len(records))
+        report.update(status='OK' if u==sorted(docs,key=key,reverse=True)[0] else 'Histórico: fuente reciente no procesada',source=u,rows=len(records),latestSource=sorted(docs,key=key,reverse=True)[0])
         break
     except Exception as e:
         report['errors'].append({'source':u,'error':str(e)[:200]})
-if report['status']=='OK':
+if report['status']=='OK' or report['status'].startswith('Histórico'):
     if report['added'] or report['updated']:
         base.update(asOf=now,projects=list(projects.values()))
         P.write_text(json.dumps(base,ensure_ascii=False,indent=2)+'\n')
