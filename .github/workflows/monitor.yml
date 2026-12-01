@@ -15,10 +15,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Consultar documentos
-        run: python3 scripts/monitor.py
+        run: |
+          python3 scripts/monitor.py
+          python3 scripts/discover.py
       - name: Registrar auditoría
         run: |
           git config user.name "SIMIP Monitor"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/health.json
+          git add data/health.json data/discovery.json
           git diff --cached --quiet || (git commit -m "Monitor: comprobación de fuentes" && git push)
