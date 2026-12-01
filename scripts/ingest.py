@@ -73,9 +73,11 @@ for u in sorted(docs,key=key,reverse=True)[:8]:
                 item['status']=old['status']
             elif not old: history.append({'date':now,'event':'Contrato detectado en planilla oficial'})
             item['history']=history
+            item['planningEvidence']='Programación oficial, no adjudicación ni financiamiento confirmado'
             if old!=item:
                 report['updated' if old else 'added']+=1
                 projects[ident]=item
+        report['ids']=sorted(records)
         report.update(status='OK' if u==sorted(docs,key=key,reverse=True)[0] else 'Histórico: fuente reciente no procesada',source=u,rows=len(records),latestSource=sorted(docs,key=key,reverse=True)[0])
         break
     except Exception as e:
