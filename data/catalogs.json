@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-06T07:41:02.199675+00:00",
+  "checkedAt": "2026-12-06T13:27:53.284849+00:00",
   "sources": [
     {
       "name": "Concesiones - cartera",
       "url": "https://concesiones.mop.gob.cl/project_category/cartera-2026-2030/",
-      "checkedAt": "2026-12-06T07:41:02.199675+00:00",
-      "lastSuccess": "2026-12-06T07:41:02.199675+00:00",
+      "checkedAt": "2026-12-06T13:27:53.284849+00:00",
+      "lastSuccess": "2026-12-06T13:27:53.284849+00:00",
       "status": "OK",
       "links": [
         {
@@ -67,8 +67,8 @@
     {
       "name": "Concesiones - licitación",
       "url": "https://concesiones.mop.gob.cl/concesiones/proyectos-en-licitacion/",
-      "checkedAt": "2026-12-06T07:41:02.199675+00:00",
-      "lastSuccess": "2026-12-06T07:41:02.199675+00:00",
+      "checkedAt": "2026-12-06T13:27:53.284849+00:00",
+      "lastSuccess": "2026-12-06T13:27:53.284849+00:00",
       "status": "OK",
       "links": [
         {
@@ -112,8 +112,8 @@
     {
       "name": "MINVU",
       "url": "https://www.minvu.gob.cl/",
-      "checkedAt": "2026-12-06T07:41:02.199675+00:00",
-      "lastSuccess": "2026-12-06T07:41:02.199675+00:00",
+      "checkedAt": "2026-12-06T13:27:53.284849+00:00",
+      "lastSuccess": "2026-12-06T13:27:53.284849+00:00",
       "status": "OK",
       "links": [
         {
@@ -127,7 +127,7 @@
     {
       "name": "DIPRES",
       "url": "https://www.dipres.gob.cl/",
-      "checkedAt": "2026-12-06T07:41:02.199675+00:00",
+      "checkedAt": "2026-12-06T13:27:53.284849+00:00",
       "lastSuccess": null,
       "status": "Error: No se encontraron enlaces pertinentes",
       "links": []
@@ -135,7 +135,7 @@
     {
       "name": "SNI",
       "url": "https://sni.gob.cl/",
-      "checkedAt": "2026-12-06T07:41:02.199675+00:00",
+      "checkedAt": "2026-12-06T13:27:53.284849+00:00",
       "lastSuccess": null,
       "status": "Error: <urlopen error timed out>",
       "links": []
@@ -143,7 +143,7 @@
     {
       "name": "ChileCompra - datos abiertos",
       "url": "https://datos-abiertos.chilecompra.cl/descargas",
-      "checkedAt": "2026-12-06T07:41:02.199675+00:00",
+      "checkedAt": "2026-12-06T13:27:53.284849+00:00",
       "lastSuccess": null,
       "status": "Error: No se encontraron enlaces pertinentes",
       "links": []
@@ -151,7 +151,7 @@
     {
       "name": "ChileCompra - OCDS",
       "url": "https://datos-abiertos.chilecompra.cl/descargas/procesos-ocds",
-      "checkedAt": "2026-12-06T07:41:02.199675+00:00",
+      "checkedAt": "2026-12-06T13:27:53.284849+00:00",
       "lastSuccess": null,
       "status": "Error: No se encontraron enlaces pertinentes",
       "links": []
