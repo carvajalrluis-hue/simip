@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T08:37:54.371872+00:00",
+  "checkedAt": "2026-12-10T14:19:26.611650+00:00",
   "sources": [
     {
       "url": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/11/RES-DGC-N%C2%B071TR.pdf",
@@ -7,7 +7,7 @@
       "status": "HTTP 200",
       "changed": false,
       "sha256": "395947ba456e9350d9ba07fc516bb4151c98c3d82b5ceb0c3a5300f30e554790",
-      "lastSuccess": "2026-12-10T08:37:54.371872+00:00"
+      "lastSuccess": "2026-12-10T14:19:26.611650+00:00"
     },
     {
       "url": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/10/contratos_obras_estudios_asesorias_por_licitar-15-septiembre-30-noviembre-2026.pdf",
@@ -15,7 +15,7 @@
       "status": "HTTP 200",
       "changed": false,
       "sha256": "6186cbc1864fa03772522ae877d5a01ba6b47225e53817530e3e23bc790086db",
-      "lastSuccess": "2026-12-10T08:37:54.371872+00:00"
+      "lastSuccess": "2026-12-10T14:19:26.611650+00:00"
     },
     {
       "url": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/12/contratos_obras_estudios_asesorias_por_licitar-15-noviembre-31-diciembre-2026.xlsx",
@@ -23,7 +23,7 @@
       "status": "HTTP 200",
       "changed": false,
       "sha256": "3306b07588b4abebe44f58133ee61a987293f3047a93a2d2fd84c79d6a4688f7",
-      "lastSuccess": "2026-12-10T08:37:54.371872+00:00"
+      "lastSuccess": "2026-12-10T14:19:26.611650+00:00"
     },
     {
       "url": "https://planeamiento.mop.gob.cl/uploads/sites/12/2026/06/contratos_obras_estudios_asesorias_por_licitar-18-junio-31-agosto-2026.xls",
@@ -31,23 +31,23 @@
       "status": "HTTP 200",
       "changed": false,
       "sha256": "74645cbcc5314d88fa1c04b9744bb0621b8fa9326709851a9fd2b54a60ea8ba1",
-      "lastSuccess": "2026-12-10T08:37:54.371872+00:00"
+      "lastSuccess": "2026-12-10T14:19:26.611650+00:00"
     },
     {
       "url": "https://concesiones.mop.gob.cl/project/teleferico-alto-hospicio-iquique/",
       "name": "Concesiones · teleférico",
       "status": "HTTP 200",
       "changed": true,
-      "sha256": "681169d0aa7fa0c4fb6a0fa5621b6cdd6e4960f4a45c2d9b4e276cb8065389bd",
-      "lastSuccess": "2026-12-10T08:37:54.371872+00:00"
+      "sha256": "88627e3e6c8004cef1d86023819926f518ec1a2315a76ad58262b5c88e8e9eec",
+      "lastSuccess": "2026-12-10T14:19:26.611650+00:00"
     },
     {
       "url": "https://planeamiento.mop.gob.cl/",
       "name": "DIRPLAN · portada",
       "status": "HTTP 200",
-      "changed": false,
-      "sha256": "47c23872ac792ad36b9345ec1e266b3658a0b7d11fae811e20562183555a648d",
-      "lastSuccess": "2026-12-10T08:37:54.371872+00:00"
+      "changed": true,
+      "sha256": "f3cd4765ae3ad6ea3a28130681d3c73e87454999a8ee67043f378e8153c0e846",
+      "lastSuccess": "2026-12-10T14:19:26.611650+00:00"
     }
   ]
 }
